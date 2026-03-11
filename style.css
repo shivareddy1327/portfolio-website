@@ -1,14 +1,56 @@
 body{
 font-family: Arial;
+margin:0;
 background:#0f172a;
 color:white;
-text-align:center;
 }
 
-h1{
+header{
+text-align:center;
+padding:40px;
+background:#020617;
+}
+
+section{
+padding:40px;
+}
+
+h2{
 color:#38bdf8;
 }
 
-ul{
-list-style:none;
+.bar{
+background:#1e293b;
+height:10px;
+border-radius:10px;
+}
+
+.bar div{
+height:10px;
+background:#38bdf8;
+}
+
+.java{ width:90%;}
+.dsa{ width:80%;}
+.js{ width:70%;}
+
+.project-card{
+background:#1e293b;
+padding:20px;
+margin:10px 0;
+border-radius:10px;
+}
+
+input,textarea{
+display:block;
+margin:10px 0;
+padding:10px;
+width:300px;
+}
+
+button{
+background:#38bdf8;
+border:none;
+padding:10px 20px;
+cursor:pointer;
 }
