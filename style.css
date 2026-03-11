@@ -5,18 +5,34 @@ background:#0f172a;
 color:white;
 }
 
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#020617;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav li{
+margin-left:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
 header{
 text-align:center;
-padding:40px;
-background:#020617;
+padding:80px;
 }
 
 section{
 padding:40px;
-}
-
-h2{
-color:#38bdf8;
 }
 
 .bar{
@@ -30,9 +46,9 @@ height:10px;
 background:#38bdf8;
 }
 
-.java{ width:90%;}
-.dsa{ width:80%;}
-.js{ width:70%;}
+.java{width:90%;}
+.dsa{width:80%;}
+.js{width:70%;}
 
 .project-card{
 background:#1e293b;
